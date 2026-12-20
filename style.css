@@ -18,7 +18,7 @@ body {
 main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
 header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; }
-.mark { width: 32px; height: 32px; border-radius: 9px; background: var(--accent); }
+.mark { width: 32px; height: 32px; border-radius: 9px; background: url(/icon.svg) center / cover; }
 nav.lang a { margin-left: 10px; color: var(--muted); text-decoration: none; font-size: 15px; }
 nav.lang a[aria-current] { color: var(--accent); font-weight: 600; }
 h1 { font-size: 30px; line-height: 1.25; margin: 0 0 4px; }
