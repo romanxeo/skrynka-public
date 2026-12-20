@@ -1,13 +1,13 @@
 /* Colors mirror src/shared/theme/tokens.ts (light and dark). */
 :root {
   --bg: #f6f5f2; --surface: #fff; --text: #1b1b1f; --muted: #6b6b76;
-  --border: #e4e1da; --accent: #5b4cf0; --accent-soft: #ece9ff;
+  --border: #e4e1da; --accent: #25396e; --accent-soft: #e3e8f4;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f0f12; --surface: #1a1a1f; --text: #f2f2f5; --muted: #9a9aa6;
-    --border: #2c2c34; --accent: #8b7fff; --accent-soft: #2a2552;
+    --border: #2c2c34; --accent: #8ea4e6; --accent-soft: #1b2440;
   }
 }
 * { box-sizing: border-box; }
