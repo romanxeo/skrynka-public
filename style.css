@@ -29,3 +29,14 @@ a { color: var(--accent); }
 .lead { background: var(--accent-soft); border-radius: 16px; padding: 16px 20px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 ul, ol { padding-left: 22px; }
+h3 { font-size: 18px; margin: 16px 0 4px; }
+.badge { font-size: 14px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 4px 12px; }
+.btn { display: inline-block; background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none; border-radius: 12px; padding: 10px 18px; margin: 4px 0 8px; }
+.steps { list-style: none; padding: 0; counter-reset: step; }
+.steps li { counter-increment: step; position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 4px 20px 12px 64px; margin: 12px 0; }
+.steps li::before { content: counter(step); position: absolute; left: 20px; top: 18px; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700; text-align: center; line-height: 30px; }
+.steps p { margin: 0 0 8px; }
+.shots { display: flex; gap: 16px; justify-content: center; margin: 24px 0; }
+.shots img { width: 46%; max-width: 260px; height: auto; border-radius: 24px; border: 6px solid #0f0f12; }
+.post { width: 100%; height: auto; border-radius: 16px; }
+footer a { color: var(--muted); }
